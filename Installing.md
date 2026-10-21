@@ -30,4 +30,6 @@ Download the new version and replace **PhotoPress.lrplugin** with it, in the sam
 
 Delete **PhotoPress.lrplugin** from the Modules folder and restart Lightroom, or, if you added it in the Plug-in Manager, select it there and click **Remove**. Remove your websites in the Plug-in Manager first if you want their passwords deleted from Lightroom.
 
+The plugin works for 14 days from first use. After that, publishing needs a [license](License).
+
 Next: [Setting up a website](Setting-up-a-website).

@@ -5,6 +5,7 @@
 - [Setting up a website](Setting-up-a-website)
 - [Publishing](Publishing)
 - [Publish services](Publish-services)
+- [License](License)
 
 **Features**
 - [Updating images](Updating-images)

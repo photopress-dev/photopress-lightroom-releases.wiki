@@ -10,6 +10,7 @@ PhotoPress for Lightroom Classic publishes photos from Lightroom to WordPress we
 2. [Setting up a website](Setting-up-a-website): an application password, adding the site in Lightroom, and Test Connection.
 3. [Publishing](Publishing): exporting to WordPress, option by option.
 4. [Publish services](Publish-services): keep a website in step with Lightroom.
+5. [License](License): the 14-day trial, and activating your license.
 
 ## Features
 

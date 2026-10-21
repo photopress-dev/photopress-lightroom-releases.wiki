@@ -10,7 +10,11 @@ Only websites that passed **Test Connection** are listed. A website you changed 
 
 ## The Export button is disabled
 
-The dialog says why at the bottom. Usually no website is chosen, or a page option is ticked without a page.
+The dialog says why at the bottom. Usually no website is chosen, or a page option is ticked without a page. After the 14-day trial, it's disabled until a license is activated: see [License](License).
+
+## "PhotoPress needs a license."
+
+The trial has ended, or your license can't be used any more. The message says which. See [If your license stops working](License#if-your-license-stops-working).
 
 ## PhotoPress doesn't appear in Lightroom
 
