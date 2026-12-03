@@ -6,7 +6,7 @@ A license is for PhotoPress for Lightroom Classic only. PhotoPress for Capture O
 
 ## Buy a license
 
-Open **File › Plug-in Manager**, select **PhotoPress**, and click **Buy a License** in the **License** section. Checkout is run by Polar, which handles the payment and any sales tax. After checkout, your license key is in Polar's customer portal: the receipt email links to it.
+Open **File › Plug-in Manager**, select **PhotoPress**, and click **Buy a License** in the **License** section. Checkout is run by Polar, which handles the payment and any sales tax. Polar then emails you an order confirmation. The key isn't in the email: click its link to Polar's customer portal (or go to [polar.sh/photopress/portal](https://polar.sh/photopress/portal)), sign in with the email address you bought with, and copy your license key from there.
 
 ## Activate it
 
@@ -19,7 +19,7 @@ The status then says who it's licensed to, and how many computers the license co
 
 A license can be activated on **two computers**, for example a desktop and a laptop. To move it to a new computer, click **Deactivate on This Computer** on the old one first. That frees the activation for the new one.
 
-If you can't get to the old computer any more, sign in to Polar's customer portal (the link is in your receipt email) and deactivate it there, or [ask for help](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose) and we'll free it. A computer deactivated in the portal stops publishing at its next license check; entering the key there activates it again.
+If you can't get to the old computer any more, sign in to [Polar's customer portal](https://polar.sh/photopress/portal) with the email address you bought with and deactivate it there, or [ask for help](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose) and we'll free it. A computer deactivated in the portal stops publishing at its next license check; entering the key there activates it again.
 
 ## New versions
 
