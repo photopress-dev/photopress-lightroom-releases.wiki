@@ -24,7 +24,7 @@ PhotoPress then appears in the Plug-in Manager as installed and running:
 
 ## Updating
 
-Download the new version and replace **PhotoPress.lrplugin** with it, in the same place. Restart Lightroom. Your websites, passwords and export settings are kept.
+The plugin tells you when a new version is out, in the export dialog and in the Plug-in Manager's **License** section, with a **Download** button. It checks about once a week, after you publish. Download the new version and replace **PhotoPress.lrplugin** with it, in the same place. Restart Lightroom. Your websites, passwords, export settings and license are kept.
 
 ## Uninstalling
 
