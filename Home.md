@@ -23,4 +23,4 @@ PhotoPress for Lightroom Classic publishes photos from Lightroom to WordPress we
 
 - [Troubleshooting](Troubleshooting): common problems, and where the plugin's log is.
 - [Report a problem](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose)
-- [Download the latest release](https://github.com/photopress-dev/photopress-lightroom-releases/releases/latest)
+- [Download the latest release](https://updates.photopress.io/lightroom/download)

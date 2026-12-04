@@ -11,7 +11,7 @@
 
 ## Install
 
-1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-lightroom-releases/releases/latest).
+1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from the [latest release](https://updates.photopress.io/lightroom/download).
 2. Unzip it. You get a folder named **PhotoPress.lrplugin**.
 3. Move it to Lightroom's Modules folder. On a Mac that's `~/Library/Application Support/Adobe/Lightroom/Modules`. In Finder, choose **Go › Go to Folder…**, paste the path, and create the **Modules** folder if it isn't there.
 4. Restart Lightroom Classic.
@@ -24,7 +24,7 @@ PhotoPress then appears in the Plug-in Manager as installed and running:
 
 ## Updating
 
-The plugin tells you when a new version is out, in the export dialog and in the Plug-in Manager's **License** section, with a **Download** button. It checks about once a week, after you publish. Download the new version and replace **PhotoPress.lrplugin** with it, in the same place. Restart Lightroom. Your websites, passwords, export settings and license are kept.
+The plugin tells you when a new version is out, in the export dialog and in the Plug-in Manager's **License** section, with a **Download** button. It checks at most once a day, after you publish. Download the new version and replace **PhotoPress.lrplugin** with it, in the same place. Restart Lightroom. Your websites, passwords, export settings and license are kept.
 
 ## Uninstalling
 
