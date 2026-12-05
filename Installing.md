@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Lightroom Classic** | A current version. The plugin is tested on macOS. |
+| **Lightroom Classic** | A current version. |
 | **WordPress** | 6.6 or later |
 | **PhotoPress** | The PhotoPress WordPress plugin, installed and active on the site |
 | **WordPress account** | One that can upload media: Author role or higher |
