@@ -47,6 +47,13 @@ Lightroom loads plugins when it starts. After installing a new version, restart 
 
 ## The plugin's log
 
-The plugin records what it did in `PhotoPress.log`, in Lightroom's log folder. On a Mac that's `~/Library/Logs/Adobe/Lightroom/LrClassicLogs`: in Finder, choose **Go › Go to Folder…** and paste it. The log has each Test Connection result, and for each photo whether it was new or updated, how it was matched, and gallery results.
+The plugin records what it did in `PhotoPress.log`, in Lightroom's log folder:
+
+- **Mac:** `~/Library/Logs/Adobe/Lightroom/LrClassicLogs`. In Finder, choose **Go › Go to Folder…** and paste it.
+- **Windows:** `%LOCALAPPDATA%\Adobe\Lightroom\Logs\LrClassicLogs`, which is `C:\Users\<your name>\AppData\Local\Adobe\Lightroom\Logs\LrClassicLogs`. In File Explorer, paste it into the address bar and press Enter.
+
+Before Lightroom Classic 14, the log folder is **LrClassicLogs** in your Documents folder, on either system.
+
+The log has each Test Connection result, and for each photo whether it was new or updated, how it was matched, and gallery results.
 
 When you [report a problem](https://github.com/photopress-dev/photopress-lightroom-releases/issues/new/choose), paste the lines from around that time. Remove your site's address or file names if you'd rather not share them.
