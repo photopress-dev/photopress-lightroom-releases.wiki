@@ -13,7 +13,9 @@
 
 1. Download the latest `PhotoPress-Lightroom-x.y.z.zip` from the [latest release](https://updates.photopress.io/lightroom/download).
 2. Unzip it. You get a folder named **PhotoPress.lrplugin**.
-3. Move it to Lightroom's Modules folder. On a Mac that's `~/Library/Application Support/Adobe/Lightroom/Modules`. In Finder, choose **Go › Go to Folder…**, paste the path, and create the **Modules** folder if it isn't there.
+3. Move it to Lightroom's Modules folder, and create the **Modules** folder if it isn't there:
+   - **Mac:** `~/Library/Application Support/Adobe/Lightroom/Modules`. In Finder, choose **Go › Go to Folder…** and paste the path.
+   - **Windows:** `%APPDATA%\Adobe\Lightroom\Modules`, which is `C:\Users\<your name>\AppData\Roaming\Adobe\Lightroom\Modules`. In File Explorer, paste the path into the address bar and press Enter.
 4. Restart Lightroom Classic.
 
 Instead of steps 3 and 4, you can keep **PhotoPress.lrplugin** anywhere you like, open **File › Plug-in Manager**, click **Add**, and choose it. Don't move or delete it afterwards: Lightroom loads it from there.
