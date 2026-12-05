@@ -8,6 +8,8 @@ A license is for PhotoPress for Lightroom Classic only. PhotoPress for Capture O
 
 Open **File › Plug-in Manager**, select **PhotoPress**, and click **Buy a License** in the **License** section. Checkout is run by Polar, which handles the payment and any sales tax. Your license key is shown on the page right after checkout. Copy it from there. It isn't in Polar's order confirmation email, but the email links to Polar's customer portal ([polar.sh/photopress/portal](https://polar.sh/photopress/portal)), where you can sign in with the email address you bought with and find your key any time.
 
+If PhotoPress doesn't work for you, ask within 14 days of buying for a full refund: see the [Refund Policy](https://photopress.io/refunds/). Buying or activating a license means you agree to the [Terms of Use](https://photopress.io/terms/). The [Privacy Policy](https://photopress.io/privacy/) says what the plugin sends, and to whom.
+
 ## Activate it
 
 1. In **File › Plug-in Manager › PhotoPress**, find the **License** section.
